@@ -1,0 +1,8 @@
+{
+    "servers": {
+        "MyLeaveMcp": {
+            "type": "http",
+            "url": "http://localhost:57972/sse"
+        }
+    }
+} 
